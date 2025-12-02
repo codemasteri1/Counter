@@ -1,0 +1,46 @@
+.buttons{
+    text-align: center;
+    font-size: 7em;
+}
+.counti{
+    color: brown;
+    text-align: center;
+    font-size: 7em;
+}
+.button{
+    font-size: 30px;
+}
+.whole{
+    margin-left: 650px;
+    width: 500px;
+    align-items: center;
+    position: absolute;
+    border-radius: 10px;
+    padding: 8px;
+    background-color: rgb(168, 172, 172);
+}
+.decreasebtn{
+    gap: 20px;
+    color: white;
+    background-color:rgb(72, 214, 169) ;
+    outline: none;
+    border-radius:10px ;
+    width: 100px;
+    height: 40px;
+}
+.resetbtn{
+    color: white;
+    background-color:rgb(3, 9, 3) ;
+    outline: none;
+    border-radius:10px ;
+    width: 100px;
+    height: 40px;
+}
+.increasebtn{
+    color: white;
+    background-color:rgb(213, 43, 120) ;
+    outline: none;
+    border-radius:10px ;
+    width: 100px;
+    height: 40px;
+}
